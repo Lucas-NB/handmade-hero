@@ -1,0 +1,22 @@
+{
+  "configurations": [
+    {
+      "name": "x64-Debug",
+      "inheritEnvironments": [ "msvc_x64" ],
+      "intelliSenseMode": "windows-msvc-x64",
+      "includePath": [
+        "${env.INCLUDE}",
+        "${workspaceRoot}\\src"
+      ],
+      "defines": [
+        "WIN32",
+        "_DEBUG",
+        "UNICODE",
+        "_UNICODE",
+        "HANDMADE_WIN32=1",
+        "HANDMADE_INTERNAL=1",
+        "HANDMADE_SLOW=1"
+      ]
+    }
+  ]
+}
